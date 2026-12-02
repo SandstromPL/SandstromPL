@@ -34,7 +34,7 @@ Merged fixes in projects like rea, AnyPS5 and Meshery, plus 7 pull requests duri
 <p><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3ASandstromPL%20repo%3Aboykopovar/AnyPS5%20repo%3Ameshery/meshery%20repo%3Amorluto/rea%20repo%3Agofr-dev/gofr">See all 55 pull requests to these repositories on GitHub →</a></p>
 </details>
 
-<sub>Featured: repositories with 1,000+ stars · drafts counted as open · refreshed automatically when PRs change.</sub>
+<sub>Featured: repositories with 1,000+ stars · drafts counted as open · refreshed automatically when PRs change · counts cover the 81 most recent of 83 public pull requests.</sub>
 <!-- PR-DASHBOARD:END -->
 
 ## Hackathons
