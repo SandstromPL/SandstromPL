@@ -14,7 +14,7 @@ Deployed and debugged Magma Core, an open-source LTE/5G networking platform, loc
 Merged fixes in projects like rea, AnyPS5 and Meshery, plus 7 pull requests during GirlScript Summer of Code 2025. The stats below update automatically within minutes of each PR.
 
 <!-- PR-DASHBOARD:START -->
-<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3ASandstromPL%20repo%3Ameshery/meshery%20repo%3Amorluto/rea%20repo%3Agofr-dev/gofr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-repos-dark.svg"><img src="assets/pr-dashboard/pr-repos-light.svg" width="100%" alt="Pull requests to featured repositories: meshery/meshery (9), morluto/rea (8), gofr-dev/gofr (3)"></picture></a>
+<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3ASandstromPL%20repo%3Aboykopovar/AnyPS5%20repo%3Ameshery/meshery%20repo%3Amorluto/rea%20repo%3Agofr-dev/gofr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-repos-dark.svg"><img src="assets/pr-dashboard/pr-repos-light.svg" width="100%" alt="Pull requests to featured repositories: boykopovar/AnyPS5 (35), meshery/meshery (9), morluto/rea (8), gofr-dev/gofr (3)"></picture></a>
 
 <details>
 <summary><b>Recent pull requests</b> · latest 8</summary>
@@ -31,10 +31,10 @@ Merged fixes in projects like rea, AnyPS5 and Meshery, plus 7 pull requests duri
 <tr><td><a href="https://github.com/meshery/meshery/pull/23982"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-merged-dark.svg"><img src="assets/pr-dashboard/pr-merged-light.svg" width="16" height="16" alt="Merged"></picture></a></td><td><a href="https://github.com/meshery/meshery/pull/23982">[Server] Change the UI HTML ETag when the HTML file changes</a><br><sub><a href="https://github.com/meshery/meshery">meshery/meshery</a>#23982 · merged Nov 23</sub></td></tr>
 </table>
 
-<p><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3ASandstromPL%20repo%3Ameshery/meshery%20repo%3Amorluto/rea%20repo%3Agofr-dev/gofr">See all 20 pull requests to these repositories on GitHub →</a></p>
+<p><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3ASandstromPL%20repo%3Aboykopovar/AnyPS5%20repo%3Ameshery/meshery%20repo%3Amorluto/rea%20repo%3Agofr-dev/gofr">See all 55 pull requests to these repositories on GitHub →</a></p>
 </details>
 
-<sub>Featured: repositories with 1,000+ stars · drafts counted as open · refreshed automatically when PRs change · counts cover the 45 most recent of 83 public pull requests.</sub>
+<sub>Featured: repositories with 1,000+ stars · drafts counted as open · refreshed automatically when PRs change.</sub>
 <!-- PR-DASHBOARD:END -->
 
 ## Hackathons
