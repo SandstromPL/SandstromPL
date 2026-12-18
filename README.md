@@ -14,27 +14,7 @@ Deployed and debugged Magma Core, an open-source LTE/5G networking platform, loc
 Merged fixes in projects like rea, AnyPS5 and Meshery, plus 7 pull requests during GirlScript Summer of Code 2025. The stats below update automatically within minutes of each PR.
 
 <!-- PR-DASHBOARD:START -->
-<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3ASandstromPL%20repo%3Aboykopovar/AnyPS5%20repo%3Ameshery/meshery%20repo%3Amorluto/rea%20repo%3Agofr-dev/gofr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-repos-dark.svg"><img src="assets/pr-dashboard/pr-repos-light.svg" width="100%" alt="Pull requests to featured repositories: boykopovar/AnyPS5 (35), meshery/meshery (9), morluto/rea (8), gofr-dev/gofr (3)"></picture></a>
-
-<details>
-<summary><b>Recent pull requests</b> · latest 8</summary>
-<br>
-
-<table>
-<tr><td><a href="https://github.com/morluto/rea/pull/15423"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-merged-dark.svg"><img src="assets/pr-dashboard/pr-merged-light.svg" width="16" height="16" alt="Merged"></picture></a></td><td><a href="https://github.com/morluto/rea/pull/15423">fix(verification): bind client expectations to the selected runtime</a><br><sub><a href="https://github.com/morluto/rea">morluto/rea</a>#15423 · merged Dec 9</sub></td></tr>
-<tr><td><a href="https://github.com/gofr-dev/gofr/pull/4691"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-open-dark.svg"><img src="assets/pr-dashboard/pr-open-light.svg" width="16" height="16" alt="Open"></picture></a></td><td><a href="https://github.com/gofr-dev/gofr/pull/4691">fix(file): refuse OpenFile(O_APPEND) on GCS, Azure and FTP instead of replacing the file…</a><br><sub><a href="https://github.com/gofr-dev/gofr">gofr-dev/gofr</a>#4691 · opened Dec 2</sub></td></tr>
-<tr><td><a href="https://github.com/meshery/meshery/pull/24665"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-open-dark.svg"><img src="assets/pr-dashboard/pr-open-light.svg" width="16" height="16" alt="Open"></picture></a></td><td><a href="https://github.com/meshery/meshery/pull/24665">[Server] Fall back to info when LOG_LEVEL is invalid or unset</a><br><sub><a href="https://github.com/meshery/meshery">meshery/meshery</a>#24665 · opened Nov 29</sub></td></tr>
-<tr><td><a href="https://github.com/gofr-dev/gofr/pull/4579"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-merged-dark.svg"><img src="assets/pr-dashboard/pr-merged-light.svg" width="16" height="16" alt="Merged"></picture></a></td><td><a href="https://github.com/gofr-dev/gofr/pull/4579">fix(file): keep OpenFile(O_RDWR) off the app host for cloud stores, and stop Seek/ReadAt…</a><br><sub><a href="https://github.com/gofr-dev/gofr">gofr-dev/gofr</a>#4579 · merged Nov 27</sub></td></tr>
-<tr><td><a href="https://github.com/gofr-dev/gofr/pull/4578"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-merged-dark.svg"><img src="assets/pr-dashboard/pr-merged-light.svg" width="16" height="16" alt="Merged"></picture></a></td><td><a href="https://github.com/gofr-dev/gofr/pull/4578">fix(file): use the os package for the local store&#x27;s file operations (#4488)</a><br><sub><a href="https://github.com/gofr-dev/gofr">gofr-dev/gofr</a>#4578 · merged Nov 27</sub></td></tr>
-<tr><td><a href="https://github.com/meshery/meshery/pull/24444"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-merged-dark.svg"><img src="assets/pr-dashboard/pr-merged-light.svg" width="16" height="16" alt="Merged"></picture></a></td><td><a href="https://github.com/meshery/meshery/pull/24444">[Server] Sanitize the design name used as the OCI image name</a><br><sub><a href="https://github.com/meshery/meshery">meshery/meshery</a>#24444 · merged Nov 27</sub></td></tr>
-<tr><td><a href="https://github.com/meshery/meshery/pull/24335"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-merged-dark.svg"><img src="assets/pr-dashboard/pr-merged-light.svg" width="16" height="16" alt="Merged"></picture></a></td><td><a href="https://github.com/meshery/meshery/pull/24335">[Server] Parse POLICY_EVAL_TIMEOUT as a Go duration, not nanoseconds</a><br><sub><a href="https://github.com/meshery/meshery">meshery/meshery</a>#24335 · merged Nov 25</sub></td></tr>
-<tr><td><a href="https://github.com/meshery/meshery/pull/23982"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pr-dashboard/pr-merged-dark.svg"><img src="assets/pr-dashboard/pr-merged-light.svg" width="16" height="16" alt="Merged"></picture></a></td><td><a href="https://github.com/meshery/meshery/pull/23982">[Server] Change the UI HTML ETag when the HTML file changes</a><br><sub><a href="https://github.com/meshery/meshery">meshery/meshery</a>#23982 · merged Nov 23</sub></td></tr>
-</table>
-
-<p><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3ASandstromPL%20repo%3Aboykopovar/AnyPS5%20repo%3Ameshery/meshery%20repo%3Amorluto/rea%20repo%3Agofr-dev/gofr">See all 55 pull requests to these repositories on GitHub →</a></p>
-</details>
-
-<sub>Featured: repositories with 1,000+ stars · drafts counted as open · refreshed automatically when PRs change.</sub>
+<sub>No pull requests to well-known repositories yet; they will appear here automatically.</sub>
 <!-- PR-DASHBOARD:END -->
 
 ## Hackathons
